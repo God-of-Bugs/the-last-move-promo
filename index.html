@@ -220,6 +220,30 @@
   @media (prefers-reduced-motion:reduce){
     #hud-scroll .arrow,.badge .pulse,#sound-pill.on .bars i{animation:none}
   }
+
+  /* ===== PREVIEW ONLY: Thiago tight-opening variant (not live) ===== */
+  #gate .tight-hook{font-family:var(--serif);font-weight:520;font-size:clamp(2.3rem,7.5vw,4.6rem);
+    line-height:1.05;margin:1.1rem 0 0;max-width:15ch}
+  #gate .tight-hook em{color:var(--red-bright)}
+  #gate .tight-vault{margin:1.15rem 0 0;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--paper)}
+  #gate .tight-vault b{color:var(--red-bright)}
+  #gate .tight-sound{margin:1.5rem 0 0;font-family:var(--serif);font-style:italic;font-weight:420;
+    font-size:clamp(1.15rem,3vw,1.5rem);color:var(--muted)}
+  #gate .loadwrap,#gate .enter{margin-top:1.9rem}
+  #ov-hero{padding-top:4.6rem;padding-bottom:3.6rem}
+  #ov-hero h1.hero-title{font-size:clamp(3rem,11vw,8.2rem)}
+  #ov-hero .tight-hook{font-family:var(--serif);font-style:italic;font-weight:460;
+    font-size:clamp(1.45rem,4.4vw,2.7rem);line-height:1.15;margin:1.15rem 0 0;color:var(--ink);
+    text-shadow:0 4px 44px rgba(0,0,0,.9)}
+  #ov-hero .tight-hook em{color:var(--red-bright)}
+  #ov-hero .tight-vault{margin:.85rem 0 0;font-size:.76rem;letter-spacing:.3em;text-transform:uppercase;color:var(--paper)}
+  #ov-hero .tight-vault b{color:var(--red-bright)}
+  #ov-hero .genre{margin-top:1rem}
+  #ov-hero .badge{margin-top:1.15rem}
+  @media (max-width:640px){
+    #gate .tight-vault{letter-spacing:.18em;line-height:1.9}
+    #ov-hero .tight-vault{letter-spacing:.18em;line-height:1.9}
+  }
 </style>
 </head>
 <body class="locked">
@@ -242,6 +266,8 @@
   <div class="stamp">Unsolved</div>
   <p class="kicker">Case File No. 0217 <span class="r">·</span> National Reserve <span class="r">·</span> 02:17 AM</p>
   <h1 class="hero-title"><span class="thin">the</span>Last Move</h1>
+  <p class="tight-hook">Nothing was stolen. <em>That was the crime.</em></p>
+  <p class="tight-vault"><b>02:17 AM</b> · Eleven seconds · Vault untouched</p>
   <p class="genre">A third-person 3D narrative detective / stealth thriller.<br />
   An impossible robbery. Eleven seconds of darkness. Nothing taken.</p>
   <span class="badge"><span class="pulse"></span>In development · A solo game by Mayank Kumar</span>
@@ -376,7 +402,9 @@
 <!-- loader + sound gate -->
 <div id="gate" role="dialog" aria-label="Enter The Last Move">
   <p class="case">Case File No. 0217 · National Reserve</p>
-  <h2>This story has a sound.</h2>
+  <h2 class="tight-hook">Nothing was stolen. <em>That was the crime.</em></h2>
+  <p class="tight-vault"><b>02:17 AM</b> · Eleven seconds of darkness · The vault untouched</p>
+  <p class="tight-sound">This story has a sound.</p>
   <div class="loadwrap">
     <div class="track"><div class="fill" id="load-fill"></div></div>
     <p class="pct" id="load-pct">Opening the case file… 0%</p>
