@@ -1,1 +1,1 @@
-{"description":"The Last Move promo page — exact export of the reviewed page","name":"the-last-move-promo","private":true,"scripts":{"build":"mkdir -p dist && cp index.html dist/index.html"},"version":"1.0.0"}
+{"description":"The Last Move promo page — exact export of the reviewed page","name":"the-last-move-promo","private":true,"scripts":{"build":"mkdir -p dist && cp index.html dist/index.html && cp public/three.min.js public/rain-piano.mp3 dist/"},"version":"1.0.0"}
